@@ -11,5 +11,5 @@ We have not selected an API/Application layer. It seem reasonable, however, to e
 The first tranche of work, for November 2022 is to find out if Fedora 6 will work as an application/API layer for our proposed OCFL DPS store. We want to set up a Fedora 6 instance, using whatever the latest production release is, test if it will meet our behavioural requirements, and then test if it will perform under system load.
 
 - Create Fedora6 server: [TASK BLOCKED BY INFRASTRUCTURAL REQUIREMENTS] 
-- Create and perform a set of behavioural tests: [#2](https://github.com/tomwrobel/dps/issues/2) and [#3](https://github.com/tomwrobel/dps/issues/3)
-- Create a set of performance tests: [#1](https://github.com/tomwrobel/dps/issues/2) and [#1](https://github.com/tomwrobel/dps/issues/3) 
+- Create and perform a set of behavioural tests: [#1](https://github.com/tomwrobel/dps/issues/1) and [#3](https://github.com/tomwrobel/dps/issues/3)
+- Create a set of performance tests: [#2](https://github.com/tomwrobel/dps/issues/2) and [#3](https://github.com/tomwrobel/dps/issues/3) 
