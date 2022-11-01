@@ -14,3 +14,5 @@ Attendees: Tom, Jason, Jay, Bhavana and Anusha
     * A version directory is created only when needed (open transactions and do everything in that transaction, as a part of a version)
     * Test what happens when the same files are uploaded again, and when files have the same name. A new version should be created.
     * The base of the ORA OCFL object need not be deep as in the examples, and when doing pair trees, there is a preference to keep it shallow (no more than 2 or 3 pairs deep).
+
+Update: The ORA OCFL repo is at https://github.com/tomwrobel/ora_ocfl
