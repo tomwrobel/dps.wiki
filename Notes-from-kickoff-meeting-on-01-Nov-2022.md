@@ -5,7 +5,7 @@ Attendees: Tom, Jason, Jay, Bhavana and Anusha
     * [#2 - Fedora 6 behavioural testing requirements](https://github.com/tomwrobel/dps/issues/2)
     * [#1 - Fedora 6 performance testing requirements](https://github.com/tomwrobel/dps/issues/1)
 
-* We will be writing code to generate objects and the test framework in python
+* We will be writing code to generate objects and the test framework in python3
 
 * To start with, we will use docker to install Fedora in our local dev environment. Once servers and access is in place, there is an [issue - #4](https://github.com/tomwrobel/dps/issues/1) to address how Fedora is going to be deployed.
 
