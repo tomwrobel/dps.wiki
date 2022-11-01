@@ -9,7 +9,7 @@ Attendees: Tom, Jason, Jay, Bhavana and Anusha
 
 * To start with, we will use docker to install Fedora in our local dev environment. Once servers and access is in place, there is an [issue - #4](https://github.com/tomwrobel/dps/issues/1) to address how Fedora is going to be deployed.
 
-* Tom will copy what an ORA OCFL object looks like in this repo (this repo is temporary and only until we get access. Then we start to use the internal gitlab). Some pointers to keep in mind
+* Tom will add what an ORA OCFL object looks like to this repo
     * Put and Post requests should not be needlessly transactional (every PUT or POST request should not create a new version).
     * A version directory is created only when needed (open transactions and do everything in that transaction, as a part of a version)
     * Test what happens when the same files are uploaded again, and when files have the same name. A new version should be created.
