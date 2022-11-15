@@ -48,3 +48,14 @@ What doe this mean?
                   ├── inventory.json.sha512
                   └── v1 [...]
   ```
+
+
+## Uploading files 
+
+* How are they stored on disk? 
+    * What object Id used?
+
+* What happens when the same file is uploaded?
+    * To a different container?
+    * To the same container?
+
